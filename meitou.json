@@ -1,0 +1,10 @@
+{
+  "id": "containeroutlines",
+  "version": "0.1.2",
+  "apiVersion": 4,
+  "assemblies": [
+    "ContainerOutlines.dll"
+  ],
+  "entry": "ContainerOutlines.ModEntry",
+  "gameVersion": ">=0.46.2"
+}

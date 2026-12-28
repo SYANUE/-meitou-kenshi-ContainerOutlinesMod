@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ContainerOutlines 0.1.0\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Locked rare containers turn red"
+msgstr "上锁的稀有容器改为红色"
+
+msgid "Off (default): a container with a rare item is outlined gold even when locked. On: every locked container is outlined red, rare or not. Applies at once."
+msgstr "关（默认）：装有稀有物品的容器即使上锁也显示金色边框。开：所有上锁的容器都显示红色边框，不管里面有没有稀有物品。局内即时生效。"
+
+msgid "Rare by price from (cats)"
+msgstr "按价格算稀有的门槛（开币）"
+
+msgid "An item whose player sale price per unit (the game's own sell price, without a particular trader's modifier) reaches this many cats counts as rare. Default 5000. Applies at once."
+msgstr "玩家出售单价（游戏自身的卖价，不叠具体商人的浮动）达到这个开币数的物品算稀有。默认 5000，局内即时生效。"
